@@ -1,0 +1,27 @@
+    body{
+      background-color:rgb(25, 25, 25);
+      color: white;
+      font-family: arial;
+    }
+    .title{
+      font-size: 25px;
+      font-weight: bold;
+    }
+    .move-icon{
+      height: 30px;
+      background-color:rgb(25, 25, 25);
+    }
+    .move-btn{
+      background-color:rgb(25, 25, 25) ;
+      border: solid;
+      border-radius: 40px;
+      height:80px;
+      width: 80px;
+      border-color: white;
+      margin: 8px;
+    }
+    .result{
+      font-size: 25px;
+      font-weight: bold;
+      margin-top: 15px;
+    }
